@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>AI Solutions</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet"
+        href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <link rel="stylesheet" href="media-query.css">
+        <style>
+           
+    
+@media  (max-width: 768px) {
+    .top-bar{
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin: 5px 0;
+    }
+    .top-bar a{
+        font-size: 16px;
+        padding: 5px 0;
+    }    
+}
+            
+           
+               
+            .top-bar {
+                background-color: black;
+                
+                display: flex;
+                color: white;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                overflow: hidden;
+            }
+            .left{
+                
+                top: 10px;
+                left: 10px;
+                color: white;
+                font-size: 20px;
+                overflow: hidden;
+            }
+            .fa-regular.fa-phone{
+                color: #90acf2;
+                overflow: hidden;
+            }
+            .fa-light.fa-envelope{
+                color: #90acf2;
+                overflow: hidden;
+            }
+            .top-bar.right,.top-bar.left{
+                display: flex;
+                align-items: center;
+                gap: 15px; 
+            }
+            .top-bar a{
+                color: white;
+                text-decoration: none;
+                font-size: 14px;
+            }
+            .right{
+                
+                top: 10px;
+                right: 10px;
+                display: flex;
+                align-items: center;
+                overflow: hidden;
+                color: white;
+                font-size: 30px;
+            }
+                i{
+                    font-size: 40px;
+                    overflow: hidden;
+                }
+                .fa-brands.fa-instagram{
+                    color: #df178f;
+                }
+                .fa-brands.fa-linkedin{
+                    color: #4f7ef4;
+                }
+                .contact-info span{
+                    margin-right: 20px;
+                }
+                .navbar {
+                    float: right;
+                    
+                    font-size: 25px;
+                    display: flex;
+                    align-items: center;
+                    justify-content:flex-end;
+                    background-color: white;
+                    gap: 11px;
+                    overflow: hidden;
+                     
+                }
+                .menu-icon{
+                    display: none;
+                    
+                }
+                .navbar a {
+                    color: black;
+                    text-decoration: none;  
+                    overflow: hidden;
+                    
+                    
+                }
+                 
+                
+                .main-content{
+                    background-image: url('foraisol.jpg');
+                    overflow: hidden;
+                    background-size: cover;
+                    background-position: center;
+                    padding: 50px 50px;   
+                    width: 100%;        
+                }
+                
+                .header-content{
+                    color: rgb(239, 236, 236);
+                    overflow: hidden;
+                }
+                 .right-image{
+                    float: right;
+                    margin: 10px;
+                    width: 550px;
+                    height: 330px;
+                    overflow: hidden;
+                }
+                .home-content{
+                    font-size: 20px;
+                    overflow: hidden;
+                    
+                }
+                
+                .container{
+                    background-color: #ffffff;
+                    display: flex;
+                    align-items: flex-start;
+                    justify-content: space-between;
+                    flex-direction: row;
+                    gap: 0;
+                    overflow: hidden;
+                    width: 100%;
+
+                    
+                }
+                .form-selection{
+                    padding: 40px;
+                    background-color: #f9f9f9;
+                    width: 40%;
+                    
+                    
+                    height: 30px;
+                }
+                .ai-benifits{
+                    float: right;
+                    padding: 40px;
+                    overflow: hidden;
+                    width: 45%;
+                    font-size: 20px;
+                    
+                    
+                }
+                h2{
+                    font-size: 24px;
+                    color: #333;
+                    margin-bottom: 30px;
+                    overflow: hidden;
+
+                }
+                .form-group{
+                   margin-bottom: 25px;
+                   
+                }
+                label{
+                    display: block;
+                    font-weight: bold;
+                    color: #555;
+                    margin-bottom: 5px;
+                    margin-bottom: 5px;
+                    
+                    
+                }
+                input,textarea{
+                    width: 100%;
+                    padding: 12px;
+                    border: 1px solid #ddd;
+                    border-radius: 4px;
+                    box-sizing: border-box;
+                    font-size: 14px;
+                    
+                }
+                input::placeholder,
+                textarea::placeholder{
+                    color: #aaa;
+                    
+
+
+                }
+                .submit-button{
+                    width: 100%;
+                    padding: 15px;
+                    background-color: #444;
+                    color: #fff;
+                    border: none;
+                    border-radius: 4px;
+                    font-size: 16px;
+                    cursor: pointer;
+                    
+
+                }
+                
+               
+                .grid-container {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: flex-start;
+                    gap: 20px;
+                    overflow: hidden;
+                    
+                }
+                .chatbots{
+                    
+                    margin: 0 auto;
+                    background-color: #fff;
+                    overflow: hidden;
+                    border-radius: 8px;
+                    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                    width: 100%;
+                }
+                .expertise-grid{
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 15px;
+                    overflow: hidden;
+                    margin-bottom: 30px;
+                }
+                .expertise-item{
+                    background-color: #ddd;
+                    border: 1px solid #e2e8f0;
+                    border-radius: 6px;
+                    padding: 30px;
+                    overflow: hidden;
+                    text-align: center;
+                    font-size: 18px;
+                    color: black;
+                    box-shadow: 0 1px 2px rgba(0,0,0,0,05);
+                }
+                
+
+                
+                .service-button{
+                    display: grid;
+                    grid-template-columns: repeat(4,1fr);
+                    gap: 15px;
+                    align-items: center;
+                    overflow: hidden;
+
+                }
+                .service-item{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    height: 55px;
+                    background-color: #ddd;
+                    font-size: 16px;
+                    color: #333;
+                    overflow: hidden;
+                    box-shadow: 0 1px 2px rgba(0,0,0,0,05);
+                }
+                button:hover{
+                    background-color: #7c9def;
+                    color: #fff;
+                    overflow: hidden;
+                }
+                 .why-choose-us {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            
+            width: 100%;
+        }
+
+        .why-choose-us h2 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+
+        .why-choose-us p.subheading {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            overflow: hidden;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+            overflow: hidden;
+        }
+
+        .feature-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            overflow: hidden;
+            width: 200px; /* Adjust width as needed */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top: 5px solid; /* Solid border for the color line */
+        }
+
+        .feature-card.extensive {
+            border-color: #3182ce;
+            
+        }
+
+        .feature-card.flexible {
+            border-color: #e5a74e;
+        }
+
+        .feature-card.quick {
+            border-color: #5a67d8;
+        }
+
+        .feature-card.cross-industry {
+            border-color: #48bb78;
+        }
+
+        .feature-card.sla-driven {
+            border-color: #e53e3e;
+        }
+
+        .feature-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+            color: #333; /* Default icon color */
+        }
+
+        .feature-card.extensive .icon {
+            color: #3182ce;
+        }
+
+        .feature-card.flexible .icon {
+            color: #e5a74e;
+        }
+
+        .feature-card.quick .icon {
+            color: #5a67d8;
+        }
+
+        .feature-card.cross-industry .icon {
+            color: #48bb78;
+        }
+
+        .feature-card.sla-driven .icon {
+            color: #e53e3e;
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: #777;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+
+        details{
+            background: #f3f1f1;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        summary{
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            position: relative;
+            overflow: hidden;
+        }
+        summary::marker{ display: none;}
+        summary::after{
+            content: "*";
+            position: absolute;
+            right: 20px;
+            font-size: 18px;
+            transition: transform 0.3s;
+            overflow: hidden;
+
+        }
+        details[open] summary::after{
+            content: "-";
+            transition: rotate(180deg);
+            overflow: hidden;
+        }
+        .faq-answer{
+            padding: 15px;
+            line-height: 1.5;
+            background: #f8f5f5;
+            overflow: hidden;
+        }
+  
+        </style>
+               
+    </head>
+    <body>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<div class="responsive">
+        <div class="top-bar">
+            <div class="left">
+                <span>
+                    <i class="fa-solid fa-phone-volume"></i>+91 7981107131
+                </span>
+                <span >
+                    <i class="fa-regular fa-envelope"></i> info@futureinvo.com
+                </span>
+
+            </div>
+            <div class="right"> follow us:
+                <a href ="https://www.linkedin.com/company/future-invo-solutions/">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href ="https://www.instagram.com/futureinvosolutions">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </div>
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Trainings</a>
+            <a href="#">Projects</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a href="#" class="nav-toggle-bar">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </nav>
+        <header class="main-content">
+
+         <div class="header-content">
+        <p class="breadcrumbs">Home > AI & Artificial Intelligence Solutions</p>
+        <h1>AI & Artificial Intelligence Solutions<br>For Smarter Business Innovation</h1>
+        <p class="tagline">Our AI solutions help businesses automate processes, enhance decision-making,
+             and unlock new growth opportunities through intelligent innovation.</p>
+    </div>
+    </header>
+    <div class="home-content">
+        <img class="right-image" src="arti.jpg">
+        <h1 style="font-size: 45px;">
+            AI & Artificial Intelligence Solutions
+        </h1>
+        <p> At Future Invo Solutions pvt ltd., we help businesses harness the true power if Artificial Intelligence to stay ahead in today's digital-first world. Our AI solutions are designed not just to automate tasks,but to transform the way organizations operate, make decisions, and deliver value to their customers. </p>
+        <p>Artificial Intelligence has the potential to reshape industries by turning raw data into meaningful insights. With our expertise,businesses can leverage AI to optimize processes, enhance security, predict market trends, and improve overall efficiency.Whether it's automating routines operations, enabling smarter analytics, and building industry-specific AI applications, we provide solutions that are scalable, reliable, and tailored to unique business needs.</p>
+        <p>What makes our AI offerings stand out is balance between innovation and practicality. We ensure that every AI solution we deliver is grounded in real-world usability. From healthcare and finance to retail and logistics, our AI-driven solutions empower the organizations to achieve sustainable growth and maintain a competitive edge.</p>
+    </div>
+    <form>
+        <div class="container">
+        <div class="form-selection"> 
+            <h2> Send us a Message</h2>
+        <div class="form-group">
+            <label for="name">Name</label>
+                <input type="text" label="Name"  placeholder="Enter your name" required><br>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+                <input type="email" label="G mail" placeholder=" Enter your email" required><br>
+        </div>
+        <div class="form-group">
+            <label for="mobile">Mobile</label>
+                <input type="tel" label="Mobile" placeholder="Enter your contact number" required><br>
+        </div>
+        <div class="form-group">
+            <label for="Message">Message</label>
+                <textarea id="text" label="Message" placeholder="Message for us" rows="4" ></textarea><br>
+        </div>
+        
+        <button type="submit">Submit</button>
+        </div>
+        
+        
+        <div class="ai-benifits">
+            <h2>Benifits With Our AI-Powered Chatbot Solutions</h2>
+            <ul>
+                <li>Data-Driven Decisions - Turn complex data into clear, actionable insights.</li>
+                <li>Process Automation - Eliminate repetitive tasks and increase operational efficiency.</li>
+                <li>Predictive analytics - Forecast trends and customer behaviour for smarter strategies.</li>
+                <li>Enhanced Security - Detect anomalies and strengthen data protection with AI-powered monitoring.</li>
+                <li>Improved Productivity - Free up teams to focus on innovation while AI handles routine work.</li>
+                <li>Cost Optimization - Reduce wastage and optimize resource allocation with intelligenty systems.</li>
+                <li>Industry-Specific Solutions - Custom AI applications tailoredfor healthcare, finance, retail, and more.</li>
+                <li>Real-Time Insights - Get instant report and analytics for faster business decisions.</li>
+                <li>Innovation Acceleration - Driven product development and service improvement with AI capabilities.</li>
+                <li>competitive Advantages - Stay ahead of the market by adopting next-gen AI technologies.</li>
+            </ul>
+        </div> 
+        </div>
+    </form>
+    <div class="chatbots">
+        <h1 >Our Expertise in AI "Artificial Intelligence" Powered chatbots </h1>
+        <div class="expertise-grid">
+            <div class="expertise-item">AI Powered chatbots</div>
+            <div class="expertise-item">Image & Video Intelligence</div>
+            <div class="expertise-item">AI OCR & Document Intelligence</div>
+            <div class="expertise-item">Generative AI Solutions</div>
+            <div class="expertise-item">AI in healthcare(Diagnostics,
+                Telemedicine AI)</div>
+            <div class="expertise-item">AI in Finance</div>
+        </div>
+    </div>
+    <div class="services">
+        <h1>Our other Services & Solutions</h1>
+        <div class="service-button">
+        <button class="service-item">IT Consulting</button>
+        <button class="service-item">Web Development</button>
+        <button class="service-item">Web Design</button>
+        <button class="service-item">Mobile Applications</button>
+        <button class="service-item">Digital Marketing Services</button>
+        <button class="service-item">AI & Artificial Intelligence Solutions</button>
+        <button class="service-item">Data Science & Big Data Analytics</button>
+        <button class="service-item">Machine Learning & Deep Learning</button>
+        <button class="service-item">Full Stack Web & Saas Development</button>
+        <button class="service-item">Cloud Services & Devops Automation</button>
+        <button class="service-item">Cybersecurity Solutions</button>
+        <button class="service-item">Bussiness Tools Development</button>
+    </div>
+    </div>
+     <div class="why-choose-us">
+        <h2>Why Choose Us?</h2>
+        <p class="subheading">Your trusted partner for cutting-edge IT solutions and digital transformation</p>
+        
+        <div class="features-grid">
+            <div class="feature-card extensive">
+                <div class="icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h3>Extensive<br>IT Expertise</h3>
+                <p>Access to a team of skilled and certified professionals across technologies like Node.js, React.js, AWS, Azure, and more.</p>
+            </div>
+            
+            <div class="feature-card flexible">
+                <div class="icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Flexible<br>Engagement Models</h3>
+                <p>Contract, Hire on contract, contract-to-hire, full-time, or offshore/on-site as per your project needs.</p>
+            </div>
+            
+            <div class="feature-card quick">
+                <div class="icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Quick<br>Turnaround</h3>
+                <p>Fast onboarding and rapid project delivery to keep your business ahead.</p>
+            </div>
+            
+            <div class="feature-card cross-industry">
+                <div class="icon">
+                    <i class="fas fa-th-large"></i>
+                </div>
+                <h3>Cross-<br>Industry Experience</h3>
+                <p>Proven success across IT consulting, cloud services, digital marketing, and enterprise solutions.</p>
+            </div>
+            
+            <div class="feature-card sla-driven">
+                <div class="icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>SLA-<br>Driven Delivery</h3>
+                <p>Dedicated account management transparent processes, and efficient digital solutions.</p>
+            </div>
+        </div>
+    </div>
+
+     <div class="faq-container">
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <details>
+                <summary>How Can AI-Powered Chatbot Solutions Services Benefit My Business?</summary>
+                <div class="faq-answer">Our consultancy services optimize your technology resources, improve operational efficiency, and help your business keep pace with evolving digital trends.</div>
+            </details>
+         </div>  
+
+          <div class="faq-item">
+            <details>
+                <summary>Do You Offer Remote Or On-Site AI-Powered Chatbot Solutions?</summary>
+                <div class="faq-answer">We offer both remote and on-site consultancy options to best meet our clients' needs, depending on project requirements and preferences.</div>
+            </details>
+         </div>
+
+          <div class="faq-item">
+            <details>
+                <summary>What Does The AI-Powered Chatbot Solutions Involve?</summary>
+                <div class="faq-answer">We start with an in-depth assessment, followed by strategic planning, solution implementation, and ongoing support to ensure sustainable growth.</div>
+            </details>
+         </div>
+
+          <div class="faq-item">
+            <details>
+                <summary>Can Future Invo IT Solutions Help With Cybersecurity Consulting?</summary>
+                <div >class="faq-answer"Yes, we provide cybersecurity consulting to help you identify risks, secure data, and protect your systems against threats. </div>
+            </details>
+         </div>
+
+          <div class="faq-item">
+            <details>
+                <summary>What Industries Does Future Invo IT Solutions Specialize In For AI-Powered Chatbot Solutions?</summary>
+                <div class="faq-answer">We work across various industries, including healthcare, finance, retail, and manufacturing, providing tailored solutions to meet each sector's unique requirements.</div>
+            </details>
+         </div>
+</div>
+
+
+<script>
+    function toggleMenu(){
+        var navbar=document.querySelector(".navbar");
+        navbar.classList.toggle("navbar-mobile-open");
+    }
+</script>
+       
+
+
+
+    </body>
+</html>
